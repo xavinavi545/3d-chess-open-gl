@@ -1,0 +1,8 @@
+pygame>=2.1.0
+PyOpenGL>=3.1.0
+PyOpenGL_accelerate>=3.1.0
+numpy>=1.21.0
+python-chess>=1.999
+trimesh>=3.9.0
+networkx
+shapely
